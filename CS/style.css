@@ -1,0 +1,128 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+body{
+    background:black;
+    color:white;
+}
+
+/* HEADER */
+.header{
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:15px;
+}
+
+.logo{
+    font-size:28px;
+    font-weight:bold;
+    color:#ff2a2a;
+}
+
+.icon{
+    font-size:24px;
+    color:#ff2a2a;
+    cursor:pointer;
+}
+
+/* LOGIN */
+.login-container{
+    height:100vh;
+    display:flex;
+    flex-direction:column;
+    justify-content:center;
+    align-items:center;
+    background:url("../img/fondo.jpg") center/cover;
+}
+
+.login-box{
+    width:90%;
+    max-width:350px;
+    text-align:center;
+}
+
+.input{
+    width:100%;
+    padding:15px;
+    margin:10px 0;
+    border:none;
+    background:#ff2a2a;
+    color:white;
+    font-size:18px;
+}
+
+.btn{
+    width:100%;
+    padding:15px;
+    margin-top:15px;
+    background:#ff2a2a;
+    border:none;
+    color:white;
+    font-size:20px;
+    cursor:pointer;
+}
+
+.btn:hover{
+    background:#cc0000;
+}
+
+/* HERO HOME */
+.hero{
+    text-align:center;
+    padding:20px;
+}
+
+.hero img{
+    width:100%;
+    border-radius:10px;
+}
+
+.catalogo-btn{
+    margin-top:20px;
+}
+
+/* PRODUCTOS */
+.producto{
+    display:flex;
+    margin:15px;
+    background:#b22222;
+    border-radius:10px;
+    overflow:hidden;
+}
+
+.producto img{
+    width:120px;
+    height:120px;
+    object-fit:cover;
+}
+
+.producto-info{
+    padding:10px;
+    flex:1;
+}
+
+.precio{
+    float:right;
+}
+
+.add{
+    font-size:30px;
+    cursor:pointer;
+}
+
+/* NAV INFERIOR */
+.nav-bottom{
+    position:fixed;
+    bottom:0;
+    width:100%;
+    display:flex;
+    justify-content:space-around;
+    padding:15px 0;
+    background:black;
+    border-top:2px solid #ff2a2a;
+}
